@@ -39,8 +39,8 @@ All tasks and amounts in the pictures are samples. There is more behind these sc
 Do this on your phone:
 
 1. Tap the orange **Download for Android** button above. If the browser warns that the file might be harmful, that is its usual warning for an app from outside the Play Store. Choose to download it anyway.
-2. Open **Daily-Task.apk** when the download is finished.
-3. The first time, Android asks you to allow apps from your browser. Tap **Settings**, switch it on and go back.
+2. When the download is finished, tap **Open**. If that message is already gone, open the browser's menu, tap **Downloads** and then **Daily-Task.apk**.
+3. The first time, Android stops your browser from installing apps. Tap **Settings** and switch on **Allow from this source**. If the phone stays on that page, go back.
 4. Tap **Install**. If Google Play Protect offers to scan the app, let it.
 5. Open **Daily Task**.
 
